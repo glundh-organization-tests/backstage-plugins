@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@axis-backstage/plugin-jira-dashboard-common": "workspace:^",
-    "@backstage/backend-defaults": "^0.8.1",
+    "@backstage/backend-defaults": "^0.15.2",
     "@backstage/backend-plugin-api": "^1.2.0",
     "@backstage/catalog-client": "^1.9.1",
     "@backstage/catalog-model": "^1.7.3",
